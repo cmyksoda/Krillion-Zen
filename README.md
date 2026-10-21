@@ -43,6 +43,16 @@ docker compose up -d --build
 
 Keep the running instance on localhost/LAN/tailscale. Do ***not*** put it on a public URL. Krillion's site is copyrighted and is not free to redistribute.
 
+## Credits
+
+- **Krillion**, the daily trivia game at [krillion.io](https://krillion.io) that this mod is built around; the game, its artwork, and its site belong to its creator
+- **Express** by TJ Holowaychuk and the Express contributors, the local web server
+- **node-sqlite3** by Mapbox and the Ghost Foundation, for the local user database
+
+## License
+
+Krillion Zen Edition is free software under the [GNU Affero General Public License, version 3](LICENSE). That covers the code in this repository only: Krillion itself isn't covered, and its site is copyrighted and not free to redistribute (see the Hosting Advisory above).
+
 ---
 
 *This project was made with AI assistance. For more information, see [my AI usage statement](https://github.com/cmyksoda/cmyksoda/blob/main/AI_USAGE.md).*
