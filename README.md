@@ -51,7 +51,7 @@ Keep the running instance on localhost/LAN/tailscale. Do ***not*** put it on a p
 
 ## License
 
-Krillion Zen Edition is free software under the [GNU Affero General Public License, version 3](LICENSE). That covers the code in this repository only: Krillion itself isn't covered, and its site is copyrighted and not free to redistribute (see the Hosting Advisory above).
+Krillion Zen Edition is free software under the [GNU Affero General Public License, version 3 or later](LICENSE). That covers the code in this repository only: Krillion itself isn't covered, and its site is copyrighted and not free to redistribute (see the Hosting Advisory above).
 
 ---
 
